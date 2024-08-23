@@ -1,1 +1,2 @@
-Welcome to the TRABALHO-WEB-1 wiki!
+Somos duas amigas que resolvemos criar um site para divulgar as joias da nossa loja, com o intuito de alcançar mais pessoas para adiquirirem nossos produtos, por que não termos tanto reconhecimento por conta de ainda sermos uma pequena empresa. Resolvemos desenvolver um site para expandir nossas vendas com intuito de termos mais visibilidade e vendas. 
+Com isso precisamos que no nosso site seja bem desenvolvido e de facíl entendimento para atrair mais os clientes, com design clean, login fácil e rápido, página inicial com amostras das joias e também uma parte especial para os clientes entrarem em contato conosco, fazendo ali suas reclamações ou seus elogios.              
