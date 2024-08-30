@@ -1,4 +1,4 @@
 Tabela de levantamento de requisitos funcionais do sistema
-| ID    | Descrição           |
-| ----- | -------------       |
-| FR-01 | Cadastro de Usuário |
+| ID    | Descrição           | Entrada          | Saida                   | Pré-Condições                |
+| ----- | -------------       | -------------    | ---------------------   | --------------------------   |
+| FR-01 | Cadastro de Usuário | Nome,email,senha | Conta do usuário criada | O sistema deve estar online. |
