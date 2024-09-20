@@ -1,5 +1,5 @@
 1- Qual o nome da empresa? 
-R- HELOIS
+R- HELOUIS
 2- Qual o segmento da empresa? 
 R- JOIAS (BIJUTERIAS, BANHADAS A PRATA E OURO),(JOIAS OURO 18K), (JOIAS PRATA PURA)
 3- Qual o público alvo da empresa?
