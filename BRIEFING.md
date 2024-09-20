@@ -7,7 +7,7 @@ R- PULICO ALVO SÃO JOVENS E ADULTOS ACIMA DE 16 ANOS
 4- O projeto se refere (1) site, (2) sistema ou (3) aplicativo? ou todos?
 R- (1) SITE
 5- A empresa possui Marca ou Manual de Identidade Visual?
-R- NÃO POSSUI, MAIS NOSSAS INSPIRAÇÕES SÃO, PALETA DE CORES NOS TONS DE VERMELHO, ESCRITA BRANCA E COM FONTE MINIMALISTA
+R- NÃO POSSUI, MAIS NOSSAS INSPIRAÇÕES SÃO, PALETA DE CORES NOS TONS DE PRETO E CINZA, ESCRITA BRANCA E COM FONTE MINIMALISTA
 6- Qual o objetivo do projeto?
 R- EXPANDIR AS VENDAS
 7- Quais são os 3 principais concorrentes da empresa?
