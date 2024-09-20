@@ -13,6 +13,7 @@ R- EXPANDIR AS VENDAS
 7- Quais são os 3 principais concorrentes da empresa?
 R- CAMILA, KAREN, CRISTNA
 8- Quais são as 3 referências de site modelo?
-R- MADAGI (https://www.madagi.com.br/), STUCCI (https://www.stucci.com.br/), AMADI
+R- MADAGI (https://www.madagi.com.br/), STUCCI (https://www.stucci.com.br/), AMADI (https://www.amadioficial.com.br/)
 9- Qual o prazo de lançamento do produto?
+R- 
 10- Vamos fazer um contrato, ok?
